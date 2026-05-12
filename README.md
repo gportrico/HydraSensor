@@ -8,6 +8,7 @@ Projeto simples de controle de acesso com RFID, API Flask, persistencia em SQLit
 - `button.py`: leitor RFID para Raspberry Pi com LEDs e buzzer.
 - `pubsub.py`: cliente PubNub usado pela API.
 - `index.html`: dashboard em tempo real servido pela propria API.
+- `analise_pandas/`: notebook Pandas, CSV ficticio e README dedicados a analise dos logs de acesso.
 
 ## Requisitos
 
